@@ -1,0 +1,24 @@
+{
+  "name": "Pagos",
+  "description": "Pago entre personas con saldos que se actualizan en tiempo real.",
+  "keywords": [
+    "relay",
+    "pago",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/pagos/",
+  "repository": "https://github.com/Coderic/pagos",
+  "success_url": "/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
